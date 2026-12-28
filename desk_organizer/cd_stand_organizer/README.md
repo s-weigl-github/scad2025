@@ -19,6 +19,7 @@ desk organizer to combat the clutter on my desk
 ![App Screenshot](basket.png)
 ![App Screenshot](basket1.png)
 ![App Screenshot](connect1.png)
+![App Screenshot](switch_stand.png)
 
 ## Authors
 
